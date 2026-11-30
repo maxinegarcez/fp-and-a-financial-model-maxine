@@ -1,0 +1,75 @@
+﻿Category,Variable,Severity,Control,Observed_Value,Description
+Capital Expenditure,Quarterly CAPEX,HIGH,Identical Quarterly Investment,1.0,Every historical quarter has the same total investment. Review the original synthetic CAPEX generation rule.
+Capital Expenditure,capex_brl,HIGH,Low Value Diversity,0.05555555555555555,Very few distinct values relative to historical observations.
+Capital Expenditure,capex_brl,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Capital Expenditure,capex_brl,HIGH,Deterministic Annual Pattern,1.0,Values repeat almost exactly every twelve months.
+Capital Expenditure,capex_brl,HIGH,CAPEX Discrete Pattern,2.0,CAPEX contains three or fewer distinct monthly values across the historical period.
+Capital Expenditure,capex_to_revenue,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Capital Expenditure,depreciacao_brl,HIGH,Constant Series,1.0,All historical observations are identical. Verify whether a contractual or structural assumption justifies the pattern.
+Cash Flow,fci_brl,HIGH,Low Value Diversity,0.05555555555555555,Very few distinct values relative to historical observations.
+Cash Flow,fci_brl,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Cash Flow,fci_brl,HIGH,Deterministic Annual Pattern,1.0,Values repeat almost exactly every twelve months.
+Cash Flow,financing_cash_flow_brl,HIGH,Low Value Diversity,0.05555555555555555,Very few distinct values relative to historical observations.
+Cash Flow,financing_cash_flow_brl,HIGH,Deterministic Quarterly Pattern,0.9393939393939394,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Cash Flow,financing_cash_flow_brl,HIGH,Deterministic Annual Pattern,0.9166666666666666,Values repeat almost exactly every twelve months.
+Costs,gross_margin,HIGH,Low Value Diversity,0.1111111111111111,Very few distinct values relative to historical observations.
+Costs,gross_margin,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Costs,gross_margin,HIGH,Deterministic Annual Pattern,1.0,Values repeat almost exactly every twelve months.
+Customers,churn,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Customers,churn,HIGH,Deterministic Annual Pattern,1.0,Values repeat almost exactly every twelve months.
+Customers,frequencia_mensal,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Customers,frequencia_mensal,HIGH,Deterministic Annual Pattern,1.0,Values repeat almost exactly every twelve months.
+Marketing,roas,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Marketing,roas,HIGH,Deterministic Annual Pattern,1.0,Values repeat almost exactly every twelve months.
+Marketing,roi,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Marketing,roi,HIGH,Deterministic Annual Pattern,1.0,Values repeat almost exactly every twelve months.
+Operating Expenses,administrativo_brl,HIGH,Constant Series,1.0,All historical observations are identical. Verify whether a contractual or structural assumption justifies the pattern.
+Profitability,roa,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Profitability,roe,HIGH,Deterministic Quarterly Pattern,0.9696969696969697,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Taxes,effective_tax_rate,HIGH,Deterministic Quarterly Pattern,1.0,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Taxes,effective_tax_rate,HIGH,Deterministic Annual Pattern,1.0,Values repeat almost exactly every twelve months.
+Treasury,amortizacao_brl,HIGH,Constant Series,1.0,All historical observations are identical. Verify whether a contractual or structural assumption justifies the pattern.
+Treasury,captacao_brl,HIGH,Low Value Diversity,0.05555555555555555,Very few distinct values relative to historical observations.
+Treasury,captacao_brl,HIGH,Deterministic Quarterly Pattern,0.9393939393939394,Values repeat almost exactly every three months. Review synthetic generation assumptions.
+Treasury,captacao_brl,HIGH,Deterministic Annual Pattern,0.9166666666666666,Values repeat almost exactly every twelve months.
+Cash Flow,financing_cash_flow_brl,MEDIUM,Dominant Value,0.9722222222222222,A single value dominates the historical series.
+Costs,gross_margin,MEDIUM,Low Variability,1.3242514922123979e-08,Coefficient of variation is unusually low under the configured threshold.
+Customers,churn,MEDIUM,Low Variability,0.0018768818415114742,Coefficient of variation is unusually low under the configured threshold.
+Customers,frequencia_mensal,MEDIUM,Low Variability,0.00013911999470418306,Coefficient of variation is unusually low under the configured threshold.
+Marketing,roas,MEDIUM,Low Variability,1.1889547144864954e-07,Coefficient of variation is unusually low under the configured threshold.
+Marketing,roi,MEDIUM,Low Variability,1.7130791433739532e-07,Coefficient of variation is unusually low under the configured threshold.
+Taxes,effective_tax_rate,MEDIUM,Low Variability,9.206689663871842e-08,Coefficient of variation is unusually low under the configured threshold.
+Treasury,captacao_brl,MEDIUM,Dominant Value,0.9722222222222222,A single value dominates the historical series.
+Cash Flow,fco_brl,INFO,High Temporal Dependence,0.9965344176547528,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Cash Flow,free_cash_flow_brl,INFO,High Temporal Dependence,0.9847947160676452,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Costs,cmv_brl,INFO,High Temporal Dependence,0.9971912547703589,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Costs,lucro_bruto_brl,INFO,High Temporal Dependence,0.9971912559244815,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Customers,clientes_finais,INFO,High Temporal Dependence,0.9998988672998524,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Customers,clientes_iniciais,INFO,High Temporal Dependence,0.9998928198858323,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Customers,perdidos,INFO,High Temporal Dependence,0.9998587468993159,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Marketing,custo_aquisicao_brl,INFO,High Temporal Dependence,0.9971912617212411,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Marketing,ganho_liquido_brl,INFO,High Temporal Dependence,0.9971912501635629,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Marketing,investimento_campanha_brl,INFO,High Temporal Dependence,0.9971912617212414,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Marketing,midia_brl,INFO,High Temporal Dependence,0.9971912617212414,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Marketing,receita_atribuida_brl,INFO,High Temporal Dependence,0.9971912536204464,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Operating Expenses,marketing_brl,INFO,High Temporal Dependence,0.9971912617212411,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Operating Expenses,opex_brl,INFO,High Temporal Dependence,0.9990589943924781,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Operating Expenses,pessoal_brl,INFO,High Temporal Dependence,0.9999999999999999,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Profitability,ebit_brl,INFO,High Temporal Dependence,0.9965777054049818,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Profitability,ebitda_brl,INFO,High Temporal Dependence,0.9965777054049818,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Profitability,ebitda_margin,INFO,High Temporal Dependence,0.9930335507042859,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Profitability,lucro_liquido_brl,INFO,High Temporal Dependence,0.9965933902851644,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Profitability,margem_liquida,INFO,High Temporal Dependence,0.9934316480944285,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Revenue,deducoes_brl,INFO,High Temporal Dependence,0.9971912553243389,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Revenue,receita_bruta_brl,INFO,High Temporal Dependence,0.9971912553243392,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Revenue,receita_liquida_brl,INFO,High Temporal Dependence,0.9971912553243388,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Revenue,vendas,INFO,High Temporal Dependence,0.9999496983066132,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Taxes,ir_cs_brl,INFO,High Temporal Dependence,0.9965933915288575,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Treasury,caixa_brl,INFO,High Temporal Dependence,0.9999036622674251,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Treasury,captacao_brl,INFO,High Zero Frequency,0.9722222222222222,Frequent zero observations. Review whether the variable represents intermittent economic activity.
+Treasury,net_debt_brl,INFO,High Temporal Dependence,0.9999661396466311,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Working Capital,compras_brl,INFO,High Temporal Dependence,0.9830399156006827,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Working Capital,estoque_brl,INFO,High Temporal Dependence,0.9971912551054406,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Working Capital,fornecedores_brl,INFO,High Temporal Dependence,0.983039919741981,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Working Capital,recebiveis_brl,INFO,High Temporal Dependence,0.9971912553243387,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.
+Working Capital,working_capital_brl,INFO,High Temporal Dependence,0.99841087044327,Strong serial dependence. This may be expected for balance sheet stocks or trending variables.

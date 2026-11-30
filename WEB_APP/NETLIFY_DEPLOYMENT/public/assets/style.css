@@ -1,0 +1,167 @@
+
+:root {
+    --background: #000000;
+    --panel: #090e17;
+    --card: #101827;
+    --border: #243247;
+    --text: #f8fafc;
+    --muted: #94a3b8;
+    --blue: #008cff;
+    --cyan: #00e5ff;
+    --green: #00d68f;
+    --purple: #a855f7;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: var(--background);
+    color: var(--text);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+    padding: 24px 6%;
+    border-bottom: 1px solid var(--border);
+    background: var(--panel);
+}
+
+.brand {
+    color: var(--cyan);
+    font-size: 26px;
+    font-weight: 900;
+    letter-spacing: 5px;
+}
+
+.brand-subtitle {
+    color: var(--muted);
+    font-size: 11px;
+    letter-spacing: 3px;
+    margin-top: 8px;
+}
+
+main {
+    max-width: 1450px;
+    margin: auto;
+    padding: 45px 5%;
+}
+
+.hero {
+    padding: 40px 0 60px;
+}
+
+.eyebrow {
+    color: var(--cyan);
+    font-size: 12px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+h1 {
+    font-size: clamp(36px, 6vw, 72px);
+    line-height: 1.1;
+    max-width: 950px;
+    margin: 20px 0;
+}
+
+h2 {
+    margin-top: 45px;
+    font-size: 28px;
+}
+
+p {
+    color: var(--muted);
+    line-height: 1.7;
+}
+
+.buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.button {
+    display: inline-block;
+    padding: 15px 24px;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    color: white;
+    background: var(--blue);
+}
+
+.button.secondary {
+    background: var(--panel);
+    border: 1px solid var(--cyan);
+    color: var(--cyan);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns:
+        repeat(auto-fit, minmax(230px, 1fr));
+    gap: 20px;
+    margin: 25px 0;
+}
+
+.card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 12px;
+    padding: 25px;
+}
+
+.card strong {
+    color: var(--cyan);
+    font-size: 35px;
+    display: block;
+    margin-bottom: 12px;
+}
+
+.card h3 {
+    color: var(--text);
+    font-size: 17px;
+}
+
+.card a {
+    color: var(--cyan);
+    text-decoration: none;
+}
+
+.card:hover {
+    border-color: var(--cyan);
+}
+
+.chart-link {
+    display: block;
+    padding: 12px;
+    margin-bottom: 8px;
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    color: var(--text);
+    text-decoration: none;
+}
+
+.chart-link:hover {
+    border-color: var(--cyan);
+    color: var(--cyan);
+}
+
+.notice {
+    padding: 20px;
+    border-left: 3px solid var(--cyan);
+    background: var(--panel);
+    margin-top: 40px;
+}
+
+footer {
+    border-top: 1px solid var(--border);
+    padding: 30px 6%;
+    color: var(--muted);
+    font-size: 12px;
+}

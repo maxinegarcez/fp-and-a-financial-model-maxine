@@ -1,0 +1,602 @@
+[
+    {
+        "Chart_ID": "12_01",
+        "Category": "EXECUTIVE",
+        "Title": "Executive Financial Overview | Budget 2027",
+        "HTML_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_01_Executive_KPI_Cards.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_01_Executive_KPI_Cards.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_02",
+        "Category": "EXECUTIVE",
+        "Title": "Integrated Net Revenue | 51 Months",
+        "HTML_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_02_Integrated_Revenue.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_02_Integrated_Revenue.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_03",
+        "Category": "EXECUTIVE",
+        "Title": "Integrated EBITDA | 51 Months",
+        "HTML_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_03_Integrated_EBITDA.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_03_Integrated_EBITDA.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_04",
+        "Category": "EXECUTIVE",
+        "Title": "Integrated Net Income | 51 Months",
+        "HTML_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_04_Integrated_Net_Income.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_04_Integrated_Net_Income.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_05",
+        "Category": "EXECUTIVE",
+        "Title": "Integrated Cash Position | 51 Months",
+        "HTML_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_05_Integrated_Cash.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_05_Integrated_Cash.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_06",
+        "Category": "EXECUTIVE",
+        "Title": "Integrated Free Cash Flow | 51 Months",
+        "HTML_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_06_Integrated_FCF.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_06_Integrated_FCF.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_07",
+        "Category": "EXECUTIVE",
+        "Title": "Annual Financial Performance",
+        "HTML_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_07_Annual_Financial_Performance.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_07_Annual_Financial_Performance.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_08",
+        "Category": "EXECUTIVE",
+        "Title": "Last Twelve Months | Financial Performance",
+        "HTML_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_08_LTM_Financial_Performance.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\EXECUTIVE\\12_08_LTM_Financial_Performance.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_09",
+        "Category": "PROFITABILITY",
+        "Title": "Profitability Margin Evolution",
+        "HTML_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_09_Profitability_Margins.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_09_Profitability_Margins.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_10",
+        "Category": "PROFITABILITY",
+        "Title": "Revenue Growth | MoM and YoY",
+        "HTML_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_10_Revenue_Growth.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_10_Revenue_Growth.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_11",
+        "Category": "PROFITABILITY",
+        "Title": "Monthly Cost Structure",
+        "HTML_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_11_Cost_Structure.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_11_Cost_Structure.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_12",
+        "Category": "PROFITABILITY",
+        "Title": "Income Statement Waterfall | Budget 2027",
+        "HTML_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_12_Income_Statement_Waterfall.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_12_Income_Statement_Waterfall.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_13",
+        "Category": "PROFITABILITY",
+        "Title": "Revenue Allocation | From Revenue to Net Income",
+        "HTML_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_13_Revenue_Sankey.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_13_Revenue_Sankey.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_14",
+        "Category": "PROFITABILITY",
+        "Title": "Net Revenue Allocation | Budget 2027",
+        "HTML_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_14_Revenue_Allocation_Donut.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_14_Revenue_Allocation_Donut.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_15",
+        "Category": "PROFITABILITY",
+        "Title": "Revenue Seasonality | Monthly Heatmap",
+        "HTML_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_15_Revenue_Seasonality.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_15_Revenue_Seasonality.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_16",
+        "Category": "PROFITABILITY",
+        "Title": "Revenue versus EBITDA | Operating Scale",
+        "HTML_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_16_Revenue_EBITDA_Scatter.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PROFITABILITY\\12_16_Revenue_EBITDA_Scatter.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_17",
+        "Category": "BALANCE_SHEET",
+        "Title": "Balance Sheet Evolution",
+        "HTML_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_17_Balance_Sheet_Evolution.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_17_Balance_Sheet_Evolution.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_18",
+        "Category": "BALANCE_SHEET",
+        "Title": "Asset Composition | Stacked Area",
+        "HTML_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_18_Assets_Stacked_Area.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_18_Assets_Stacked_Area.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_19",
+        "Category": "BALANCE_SHEET",
+        "Title": "Asset Composition | December 2027",
+        "HTML_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_19_Asset_Composition_Donut.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_19_Asset_Composition_Donut.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_20",
+        "Category": "BALANCE_SHEET",
+        "Title": "Balance Sheet | Asset Treemap",
+        "HTML_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_20_Asset_Treemap.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_20_Asset_Treemap.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_21",
+        "Category": "BALANCE_SHEET",
+        "Title": "Financial Debt and Net Debt",
+        "HTML_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_21_Debt_and_Net_Debt.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_21_Debt_and_Net_Debt.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_22",
+        "Category": "BALANCE_SHEET",
+        "Title": "Capital Structure Ratios",
+        "HTML_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_22_Capital_Structure_Ratios.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_22_Capital_Structure_Ratios.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_23",
+        "Category": "BALANCE_SHEET",
+        "Title": "Funding Structure | December 2027",
+        "HTML_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_23_Capital_Structure_Donut.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BALANCE_SHEET\\12_23_Capital_Structure_Donut.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_24",
+        "Category": "CASH_FLOW",
+        "Title": "Cash Flow Statement | Three Activities",
+        "HTML_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_24_Cash_Flow_Components.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_24_Cash_Flow_Components.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_25",
+        "Category": "CASH_FLOW",
+        "Title": "Operating Cash Flow versus Free Cash Flow",
+        "HTML_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_25_Operating_and_Free_Cash_Flow.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_25_Operating_and_Free_Cash_Flow.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_26",
+        "Category": "CASH_FLOW",
+        "Title": "Cash Flow Bridge | Budget 2027",
+        "HTML_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_26_Cash_Flow_Waterfall.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_26_Cash_Flow_Waterfall.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_27",
+        "Category": "CASH_FLOW",
+        "Title": "Cash Conversion Efficiency",
+        "HTML_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_27_Cash_Conversion_Ratios.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_27_Cash_Conversion_Ratios.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_28",
+        "Category": "CASH_FLOW",
+        "Title": "Quarterly Cash Range | Observed Monthly Balances",
+        "HTML_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_28_Quarterly_Cash_Candlestick.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_28_Quarterly_Cash_Candlestick.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_29",
+        "Category": "CASH_FLOW",
+        "Title": "Liquidity Stress Test | Monthly Cash",
+        "HTML_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_29_Liquidity_Stress_Test.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_29_Liquidity_Stress_Test.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_30",
+        "Category": "CASH_FLOW",
+        "Title": "Minimum and Closing Cash | Stress Tests",
+        "HTML_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_30_Stress_Minimum_Cash.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_30_Stress_Minimum_Cash.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_31",
+        "Category": "CASH_FLOW",
+        "Title": "Potential Funding Requirements",
+        "HTML_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_31_Funding_Requirements.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CASH_FLOW\\12_31_Funding_Requirements.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_32",
+        "Category": "WORKING_CAPITAL",
+        "Title": "Working Capital Components",
+        "HTML_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_32_Working_Capital_Components.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_32_Working_Capital_Components.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_33",
+        "Category": "WORKING_CAPITAL",
+        "Title": "Net Operating Working Capital",
+        "HTML_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_33_Net_Working_Capital.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_33_Net_Working_Capital.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_34",
+        "Category": "WORKING_CAPITAL",
+        "Title": "Working Capital Days | DSO, DIO and DPO",
+        "HTML_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_34_DSO_DIO_DPO.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_34_DSO_DIO_DPO.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_35",
+        "Category": "WORKING_CAPITAL",
+        "Title": "Cash Conversion Cycle | Days",
+        "HTML_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_35_Cash_Conversion_Cycle.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_35_Cash_Conversion_Cycle.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_36",
+        "Category": "WORKING_CAPITAL",
+        "Title": "Working Capital Sensitivity | Closing Cash",
+        "HTML_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_36_DSO_DPO_Cash_Heatmap.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_36_DSO_DPO_Cash_Heatmap.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_37",
+        "Category": "WORKING_CAPITAL",
+        "Title": "Working Capital Sensitivity | Free Cash Flow",
+        "HTML_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_37_DSO_DPO_FCF_Heatmap.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_37_DSO_DPO_FCF_Heatmap.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_38",
+        "Category": "WORKING_CAPITAL",
+        "Title": "Operating Liquidity Proxy | Excludes Debt Maturities",
+        "HTML_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_38_Operating_Liquidity_Proxy.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\WORKING_CAPITAL\\12_38_Operating_Liquidity_Proxy.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_39",
+        "Category": "CUSTOMER_MARKETING",
+        "Title": "Customer Base Evolution",
+        "HTML_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_39_Customer_Base.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_39_Customer_Base.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_40",
+        "Category": "CUSTOMER_MARKETING",
+        "Title": "Customer Acquisition versus Customer Loss",
+        "HTML_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_40_Customer_Acquisition_and_Loss.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_40_Customer_Acquisition_and_Loss.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_41",
+        "Category": "CUSTOMER_MARKETING",
+        "Title": "Customer Churn and Retention",
+        "HTML_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_41_Churn_and_Retention.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_41_Churn_and_Retention.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_42",
+        "Category": "CUSTOMER_MARKETING",
+        "Title": "Customer Acquisition Cost | CAC",
+        "HTML_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_42_CAC_Evolution.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_42_CAC_Evolution.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_43",
+        "Category": "CUSTOMER_MARKETING",
+        "Title": "Customer Lifetime Value | Revenue-Based",
+        "HTML_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_43_LTV_Evolution.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_43_LTV_Evolution.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_44",
+        "Category": "CUSTOMER_MARKETING",
+        "Title": "Customer Unit Economics | LTV / CAC",
+        "HTML_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_44_LTV_to_CAC.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_44_LTV_to_CAC.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_45",
+        "Category": "CUSTOMER_MARKETING",
+        "Title": "Marketing Return | ROAS and ROI",
+        "HTML_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_45_ROAS_and_ROI.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_45_ROAS_and_ROI.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_46",
+        "Category": "CUSTOMER_MARKETING",
+        "Title": "Customer Unit Economics | CAC, LTV and Scale",
+        "HTML_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_46_Customer_Unit_Economics_Bubble.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\CUSTOMER_MARKETING\\12_46_Customer_Unit_Economics_Bubble.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_47",
+        "Category": "PLANNING",
+        "Title": "Budget versus Latest Estimate | Revenue",
+        "HTML_File": "INTERACTIVE_CHARTS\\PLANNING\\12_47_Budget_LE_Revenue.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PLANNING\\12_47_Budget_LE_Revenue.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_48",
+        "Category": "PLANNING",
+        "Title": "Budget versus Latest Estimate | EBITDA",
+        "HTML_File": "INTERACTIVE_CHARTS\\PLANNING\\12_48_Budget_LE_EBITDA.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PLANNING\\12_48_Budget_LE_EBITDA.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_49",
+        "Category": "PLANNING",
+        "Title": "Budget versus Latest Estimate | Net Income",
+        "HTML_File": "INTERACTIVE_CHARTS\\PLANNING\\12_49_Budget_LE_Net_Income.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PLANNING\\12_49_Budget_LE_Net_Income.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_50",
+        "Category": "PLANNING",
+        "Title": "Budget versus Latest Estimate | OPEX",
+        "HTML_File": "INTERACTIVE_CHARTS\\PLANNING\\12_50_Budget_LE_OPEX.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PLANNING\\12_50_Budget_LE_OPEX.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_51",
+        "Category": "PLANNING",
+        "Title": "Budget versus Latest Estimate | CAPEX",
+        "HTML_File": "INTERACTIVE_CHARTS\\PLANNING\\12_51_Budget_LE_CAPEX.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PLANNING\\12_51_Budget_LE_CAPEX.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_52",
+        "Category": "PLANNING",
+        "Title": "Budget versus Latest Estimate | Closing Cash",
+        "HTML_File": "INTERACTIVE_CHARTS\\PLANNING\\12_52_Budget_LE_Cash.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PLANNING\\12_52_Budget_LE_Cash.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_53",
+        "Category": "PLANNING",
+        "Title": "Budget Revenue Growth | Management Gauge",
+        "HTML_File": "INTERACTIVE_CHARTS\\PLANNING\\12_53_Budget_Revenue_Growth_Gauge.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PLANNING\\12_53_Budget_Revenue_Growth_Gauge.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_54",
+        "Category": "PLANNING",
+        "Title": "EBITDA Budget Benchmark | Bullet Chart",
+        "HTML_File": "INTERACTIVE_CHARTS\\PLANNING\\12_54_Budget_EBITDA_Bullet.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\PLANNING\\12_54_Budget_EBITDA_Bullet.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_55",
+        "Category": "SCENARIOS",
+        "Title": "Revenue | Worst, Base and Best Case",
+        "HTML_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_55_Scenario_Revenue.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_55_Scenario_Revenue.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_56",
+        "Category": "SCENARIOS",
+        "Title": "EBITDA | Worst, Base and Best Case",
+        "HTML_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_56_Scenario_EBITDA.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_56_Scenario_EBITDA.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_57",
+        "Category": "SCENARIOS",
+        "Title": "Cash | Worst, Base and Best Case",
+        "HTML_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_57_Scenario_Cash.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_57_Scenario_Cash.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_58",
+        "Category": "SCENARIOS",
+        "Title": "Tornado Analysis | EBITDA Sensitivity",
+        "HTML_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_58_EBITDA_Tornado.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_58_EBITDA_Tornado.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_59",
+        "Category": "SCENARIOS",
+        "Title": "Price and Volume Sensitivity | EBITDA",
+        "HTML_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_59_Price_Volume_EBITDA_Heatmap.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_59_Price_Volume_EBITDA_Heatmap.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_60",
+        "Category": "SCENARIOS",
+        "Title": "3D Financial Sensitivity | Price x Volume x EBITDA",
+        "HTML_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_60_EBITDA_Sensitivity_Surface_3D.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_60_EBITDA_Sensitivity_Surface_3D.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_61",
+        "Category": "SCENARIOS",
+        "Title": "EBITDA Profitability Contour",
+        "HTML_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_61_EBITDA_Contour.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_61_EBITDA_Contour.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_62",
+        "Category": "SCENARIOS",
+        "Title": "EBITDA Bridge | Base to Worst Case",
+        "HTML_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_62_Worst_Case_EBITDA_Bridge.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\SCENARIOS\\12_62_Worst_Case_EBITDA_Bridge.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_63",
+        "Category": "BREAK_EVEN",
+        "Title": "Interactive Break-Even | Revenue versus Total Costs",
+        "HTML_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_63_Interactive_Classic_Break_Even.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_63_Interactive_Classic_Break_Even.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_64",
+        "Category": "BREAK_EVEN",
+        "Title": "Operating Profit | Zero Profit Intersection",
+        "HTML_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_64_Profit_Zero_Intersection.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_64_Profit_Zero_Intersection.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_65",
+        "Category": "BREAK_EVEN",
+        "Title": "Monthly Revenue versus Operating Break-Even",
+        "HTML_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_65_Monthly_Break_Even_Revenue.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_65_Monthly_Break_Even_Revenue.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_66",
+        "Category": "BREAK_EVEN",
+        "Title": "Monthly Sales Orders versus Break-Even Orders",
+        "HTML_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_66_Monthly_Break_Even_Orders.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_66_Monthly_Break_Even_Orders.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_67",
+        "Category": "BREAK_EVEN",
+        "Title": "Annual Break-Even | EBITDA, EBIT and EBT",
+        "HTML_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_67_Annual_Break_Even_Comparison.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_67_Annual_Break_Even_Comparison.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_68",
+        "Category": "BREAK_EVEN",
+        "Title": "Margin of Safety | Scenario Comparison",
+        "HTML_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_68_Margin_of_Safety.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_68_Margin_of_Safety.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_69",
+        "Category": "BREAK_EVEN",
+        "Title": "Degree of Operating Leverage",
+        "HTML_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_69_Operating_Leverage.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\BREAK_EVEN\\12_69_Operating_Leverage.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_70",
+        "Category": "INVESTMENTS",
+        "Title": "Capital Expenditure | Historical and Planned",
+        "HTML_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_70_Integrated_CAPEX.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_70_Integrated_CAPEX.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_71",
+        "Category": "INVESTMENTS",
+        "Title": "Project-Based CAPEX | Budget 2027",
+        "HTML_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_71_Project_Based_CAPEX.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_71_Project_Based_CAPEX.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_72",
+        "Category": "INVESTMENTS",
+        "Title": "CAPEX Investment Allocation | Budget 2027",
+        "HTML_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_72_CAPEX_Allocation.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_72_CAPEX_Allocation.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_73",
+        "Category": "INVESTMENTS",
+        "Title": "Capital Expenditure versus Depreciation",
+        "HTML_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_73_CAPEX_vs_Depreciation.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_73_CAPEX_vs_Depreciation.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_74",
+        "Category": "INVESTMENTS",
+        "Title": "Net Fixed Asset Evolution",
+        "HTML_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_74_Fixed_Asset_Evolution.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_74_Fixed_Asset_Evolution.json",
+        "Status": "PASS"
+    },
+    {
+        "Chart_ID": "12_75",
+        "Category": "INVESTMENTS",
+        "Title": "Capital Investment Intensity",
+        "HTML_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_75_CAPEX_Intensity.html",
+        "JSON_File": "INTERACTIVE_CHARTS\\INVESTMENTS\\12_75_CAPEX_Intensity.json",
+        "Status": "PASS"
+    }
+]

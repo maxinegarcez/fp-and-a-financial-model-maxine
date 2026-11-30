@@ -1,0 +1,16 @@
+{
+    "Project": "FIA Consulting Tech",
+    "Module": "14B",
+    "Application": "Dynamic Financial Intelligence Platform",
+    "Framework": "Dash",
+    "Deployment": "Plotly Cloud",
+    "Financial_Datasets": 7,
+    "Validated_Excel_Sheets": 10,
+    "Application_Tests": 34,
+    "Passed_Tests": 34,
+    "Failed_Tests": 0,
+    "Application_Files": 10,
+    "Application_Size_MB": 0.57,
+    "Deployment_Ready": true,
+    "Cloud_Publication_Completed": false
+}

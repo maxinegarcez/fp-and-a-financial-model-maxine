@@ -1,0 +1,11 @@
+{
+    "project": "FIA Consulting Tech",
+    "application": "Financial Intelligence Dashboard",
+    "deployment": "Netlify Static",
+    "charts": 75,
+    "categories": 10,
+    "public_files": 94,
+    "size_mb": 56.52,
+    "deployment_ready": true,
+    "publication_completed": false
+}

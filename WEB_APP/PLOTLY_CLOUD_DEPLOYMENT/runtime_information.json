@@ -1,0 +1,10 @@
+{
+    "Local_Python_Version": "3.13.14",
+    "Application_Framework": "Dash",
+    "Application_Entry_Point": "app.py",
+    "WSGI_Entry_Point": "app:server",
+    "Server_Host": "0.0.0.0",
+    "Port": "Environment variable PORT or 8050",
+    "Data_Source": "Synthetic financial datasets",
+    "Deployment_Type": "Dynamic Python Web Application"
+}

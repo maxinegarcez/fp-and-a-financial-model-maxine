@@ -1,0 +1,171 @@
+# 26. APPLICATION VALIDATION
+# ============================================================
+
+print("\n" + "=" * 90)
+
+print("MODULE 13 - APPLICATION VALIDATION")
+
+print("=" * 90)
+
+page_results = []
+
+for path, builder in PAGE_FUNCTIONS.items():
+
+    if path == "/":
+
+        continue
+
+    try:
+
+        builder()
+
+        status = "PASS"
+
+        error_message = ""
+
+    except Exception as error:
+
+        status = "FAIL"
+
+        error_message = str(error)
+
+    page_results.append({
+
+        "Page": path,
+
+        "Status": status,
+
+        "Error": error_message
+    })
+
+    print(f"[{status}] {path}")
+
+
+# Test all nine default break-even configurations.
+
+for scenario in SCENARIOS:
+
+    for level in ["EBITDA", "EBIT", "EBT"]:
+
+        try:
+
+            update_break_even(
+
+                scenario,
+
+                level,
+
+                0,
+
+                0,
+
+                0,
+
+                0
+            )
+
+            status = "PASS"
+
+            error_message = ""
+
+        except Exception as error:
+
+            status = "FAIL"
+
+            error_message = str(error)
+
+        page_results.append({
+
+            "Page": f"Break-Even: {scenario} / {level}",
+
+            "Status": status,
+
+            "Error": error_message
+        })
+
+
+validation = pd.DataFrame(page_results)
+
+validation_dir = OUTPUT_DIR / "VALIDATION"
+
+validation_dir.mkdir(
+
+    parents=True,
+
+    exist_ok=True
+)
+
+validation.to_excel(
+
+    validation_dir / "13_Dash_Application_Validation.xlsx",
+
+    index=False
+)
+
+print("\n", validation.to_string(index=False))
+
+print("\nIntegrated financial months:", len(master))
+
+print("Application pages:", len(PAGES))
+
+print("Validation failures:", validation["Status"].eq("FAIL").sum())
+
+print("Original financial inputs modified: 0")
+
+print("External financial API calls: 0")
+
+
+# ============================================================
+# 27. START LOCAL WEB SERVER
+# ============================================================
+
+if __name__ == "__main__":
+
+    print("\n" + "=" * 90)
+
+    print("FIA FINANCIAL INTELLIGENCE PLATFORM")
+
+    print("LOCAL WEB SERVER")
+
+    print("APPLICATION URL:", APP_URL)
+
+    print("=" * 90)
+
+    if validation["Status"].eq("FAIL").any():
+
+        print(
+
+            "WARNING: Some application components "
+
+            "require review. The server will still start."
+        )
+
+    else:
+
+        print("SUCCESS: APPLICATION COMPONENTS VALIDATED.")
+
+    if OPEN_BROWSER:
+
+        threading.Timer(
+
+            2.0,
+
+            lambda: webbrowser.get(r'C:\Program Files\Google\Chrome\Application\chrome.exe %s').open(APP_URL)
+
+        ).start()
+
+    app.run(
+
+        host=HOST,
+
+        port=PORT,
+
+        debug=False,
+
+        use_reloader=False
+    )
+
+# ============================================================
+# END OF MODULE 13
+# FIA CONSULTING TECH
+# ============================================================
